@@ -15,3 +15,9 @@ leuk zou zijn als we foutmeldingen ontwerpen voor de text inputs. Na het gesprek
 gemaakt met een nieuwe verbeterde ontwerp en de feedback verwerkt. Ik had de formulier en de google map
 dunner gemaakt en text inputs onder elkaar gezet. Verder heb ik alleen de achtergrond van de formulier groen
 gemaakt en de rest grijs om meer focus te leggen op de formulier.
+
+## Integreren
+Toen ik klaar was met de code kon ik eindelijk de contactpagina op Github pages plaatsen. De website zag er goed uit. Dus ik had de link een naam gegeven. Zo is de link makkelijk te onthouden en ziet het er goed uit in mijn presentatie.
+
+## Testen
+Tijdens het testen had ik geen problemen tegengekomen. Hij was responsive en klaar voor de presentatie
