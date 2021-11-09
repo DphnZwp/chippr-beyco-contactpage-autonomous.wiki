@@ -10,8 +10,8 @@ Ik had verschillende ontwerpen geschetst hoe ik die contactpagina eruit wil late
 
 ## Bouwen
 Bij de eerste iteratie had ik een foutmelding bij de animatie van het formulier. De foutmelding was dat als je op de text inputs drukt of typt de voorkant van het formulier omdraait in plaats van de achterkant die ik zelf heb ontworpen. Voor de rest was het ontwerp wel goed gelukt. Het enigste wat voor mijn gevoel ontbrak was een groene plaatsmarkering. Omdat het me alleen gelukt was om de Google map grijs te maken.
-![Schermafbeelding 2021-11-09 215340](https://user-images.githubusercontent.com/69635977/141003085-2f168ba1-abe3-4a2c-b8ae-b072fb84ec21.png)
-![Schermafbeelding 2021-11-09 215403](https://user-images.githubusercontent.com/69635977/141003120-7c1f5b61-0856-4d8c-b05a-d709495e317a.png)
+![Nieuwe schets](https://user-images.githubusercontent.com/69635977/141003085-2f168ba1-abe3-4a2c-b8ae-b072fb84ec21.png)
+![Nieuwe schets voor de animatie](https://user-images.githubusercontent.com/69635977/141003120-7c1f5b61-0856-4d8c-b05a-d709495e317a.png)
 
 Nadat ik klaar was met de eerste iteratie heb ik het aan de opdrachtgever laten zien. De opdrachtgever heeft me
 verteld dat de lettertype van de paragraaf tekst niet klopt. Ook wilt ze dat de iconen svg moeten zijn en dat het
