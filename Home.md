@@ -9,6 +9,7 @@ Ik had verschillende ontwerpen geschetst hoe ik die contactpagina eruit wil late
 
 ## Bouwen
 Bij de eerste iteratie had ik een foutmelding bij de animatie van het formulier. De foutmelding was dat als je op de text inputs drukt of typt de voorkant van het formulier omdraait in plaats van de achterkant die ik zelf heb ontworpen. Voor de rest was het ontwerp wel goed gelukt. Het enigste wat voor mijn gevoel ontbrak was een groene plaatsmarkering. Omdat het me alleen gelukt was om de Google map grijs te maken.
+![Schermafbeelding 2021-11-09 214130](https://user-images.githubusercontent.com/69635977/141002475-4307dbdc-beb7-4e9e-8012-b7d7e46a035a.png)
 
 Nadat ik klaar was met de eerste iteratie heb ik het aan de opdrachtgever laten zien. De opdrachtgever heeft me
 verteld dat de lettertype van de paragraaf tekst niet klopt. Ook wilt ze dat de iconen svg moeten zijn en dat het
@@ -21,4 +22,4 @@ gemaakt en de rest grijs om meer focus te leggen op de formulier.
 Toen ik klaar was met de code kon ik eindelijk de contactpagina op Github pages plaatsen. De website zag er goed uit. Dus ik had de link een naam gegeven. Zo is de link makkelijk te onthouden en ziet het er goed uit in mijn presentatie.
 
 ## Testen
-Tijdens het testen had ik geen problemen tegengekomen. Hij was responsive en klaar voor de presentatie
+Tijdens het testen had ik geen problemen tegengekomen. Hij was responsive en klaar voor de presentatie.
